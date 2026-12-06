@@ -8,8 +8,7 @@ utilization, grounded in source data with citations.
 
 ## Status
 
-Early build. Current step: validating the data source and standing up
-ingestion before touching the agent layer.
+In progress. Currently validating the data source and standing up ingestion, with the agent layer coming next.
 
 ## Data source
 
